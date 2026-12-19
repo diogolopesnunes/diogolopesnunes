@@ -4,9 +4,8 @@ Full Stack Developer | React & Python Enthusiast | Building web applications and
 
 🎓 Systems Development Technician — SENAI
 <br>
-🎓 High School — expected graduation in 2026
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <h3>FrontEnd</h3>
 <p>
@@ -61,18 +60,6 @@ Full Stack Developer | React & Python Enthusiast | Building web applications and
     <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square" height="25" style="vertical-align: middle;" />
   </span>
 </p>
-
-<h3>Operating Systems</h3>
-<p>
-  <span style="white-space: nowrap;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linuxmint/linuxmint-original.svg" width="25" height="25" style="vertical-align: middle;" />
-    <img src="https://img.shields.io/badge/Linux Mint-87CF3E?style=flat-square" height="25" style="vertical-align: middle;" />
-  </span>
-  <span style="white-space: nowrap;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="25" height="25" style="vertical-align: middle;" />
-    <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square" height="25" style="vertical-align: middle;" />
-  </span>
-</p>
     
 <h3>Tools</h3>
 <p>
@@ -106,13 +93,9 @@ Full Stack Developer | React & Python Enthusiast | Building web applications and
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square" height="25" style="vertical-align: middle;" />
   </span>
 
-  <span style="white-space: nowrap;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" width="25" height="25" style="vertical-align: middle;" />
-    <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square" height="25" style="vertical-align: middle;" />
-  </span>
 </p>
 
-<h2>💫 Featured Projects</h3>
+<h2>Featured Projects</h2>
 
 ### [Conectando e Doando](https://github.com/diogolopesnunes/conectando-e-doando)
 
