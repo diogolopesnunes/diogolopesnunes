@@ -120,3 +120,29 @@ The project was developed with Python and Flask, using Firebird SQL as the datab
 
 **Short description:**  
 Financial management system for small businesses, with income and expense control, balance tracking, dashboards, user management and credit simulation.
+
+---
+
+### Cursando
+
+A full stack e-learning platform designed to connect students and instructors through online courses. The system includes user authentication, different access levels for students, instructors and administrators, course management, subscription plans, Pix payment integration and lesson progress tracking.
+
+The application was built with a React/Vite frontend and a Python Flask backend, using Firebird SQL as the database. It also includes video streaming with MPEG-DASH, DRM integration using ClearKey and a customizable video player powered by Shaka Player.
+
+**Tech Stack:** React, Vite, Python, Flask, Firebird SQL, JWT, Shaka Player, Shaka Packager, MPEG-DASH.
+
+**Short description:**  
+Full stack e-learning platform with course management, subscriptions, Pix payments, lesson progress tracking and DRM-protected video streaming.
+
+---
+
+### [EasySupport AI](https://github.com/diogolopesnunes/EasySupport-AI)
+
+An intelligent corporate support assistant designed to automate customer support and internal ticket management. The system includes machine learning-based urgency classification, contextual information retrieval using RAG and AI-generated responses based on a knowledge base.
+
+The application was developed in Python using Streamlit as the user interface, Chroma as the vector database and OpenAI for response generation. It also integrates the Model Context Protocol (MCP) for ticket management, human approval workflows, automated testing and activity logging.
+
+**Tech Stack:** Python, Streamlit, Machine Learning, OpenAI API, Chroma, RAG, MCP, SQLite, Pytest.
+
+**Short description:**  
+AI-powered corporate support assistant with urgency classification, contextual response generation, automated ticket management and human approval workflows.
